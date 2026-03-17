@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+     <h1>Reg. Form </h1>  
+     
+     <form action="submit.php">
+        <fieldset>
+            <legend>Personal Info</legend>
+        <label for="name">Name:</label>
+<input type="text"  id="name" value="Erode" pattern="[a-zA-Z .]{3,20}" placeholder="Enter your name here" required >
+<br><br>
+<label for="mobile">Mobile:</label>
+<input type="tel" id="mobile" pattern="[0-9]{10}" placeholder="Enter your mobile number" required >
+<br><br>
+<label for="hobby">Hobby:</label>
+<input type="text"  id="hobby" value="Singing" minlength="10" maxlength="30" placeholder="Enter your name here" required >
+<br><br>
+<label for="email">Email</label>
+<input type="email" name="email" id="email" placeholder="email" required multiple> <br><br>
+
+<input type="color"><br><br>
+<input type="password" name="password" id="password"> <br><br>
+
+<input type="datetime-local" required><br><br>
+
+<label for="gender">Gender</label>
+<input type="radio" name="gender" id="male" value="male">
+<label for="male">Male</label>
+
+<input type="radio" name="gender" id="female" >
+<label for="female">Female</label>
+
+<input type="radio" name="gender" id="others" checked>
+<label for="others">Others</label>
+</fieldset>
+<br><br>
+<fieldset>
+    <legend>General Info</legend>
+<input type="checkbox" id="iagree" checked> <label for="iagree">I agree to the terms</label>
+<br><br>
+
+<input type="file" accept=".jpg,.doc,.pdf" multiple><br><br>
+<input type="image" src="download.jpeg" name="myimage">
+
+<input type="number" name="age" min="16" max="30">
+<input type="number" name="mobilenum" placeholder="mobile no.">
+<INPUT type="range" value="20" maxx="200"></INPUT>
+
+</fieldset>
+<br><br>
+<button>Click here</button><br>
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+
+<br><br>
+<input type="search">
+<input type="url">
+<br><br>
+<label for="course">Select your course</label>
+<select name="course" id="course" multiple size="6">
+    <optgroup label="FRONTEND">
+    <option value="html">HTML</option>
+    <option value="css">CSS</option>
+    <option value="bs">Bootstrap</option>
+</optgroup>
+<optgroup label="BACKEND">
+
+    <option value="php">PHP</option>
+    <option value="html">Node.js</option>
+</optgroup>
+<optgroup label="DB">
+
+    <option value="html">MySQL</option>
+    <option value="html">MongoDB</option>
+</optgroup>
+</select>
+<br><br>
+<label for="remarks">remarks</label>
+<input type="textarea" name="remarks" id="remarks" size="30"><br><br>
+
+<input list="browser">
+<datalist id="browser">
+    <option value="IE">
+    <option value="Crome">
+    <option value="Firefox">
+    <option value="Edge">
+    <option value="IEqwe">
+</datalist>
+
+</form>
+     
+    </body>
+</html>
